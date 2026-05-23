@@ -1,0 +1,1 @@
+Fedora linux is a red hat distribution and uses rpm package management.
